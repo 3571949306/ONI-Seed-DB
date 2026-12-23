@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T15:06:21Z",
-  "totalSeeds": 213628,
+  "updatedAt": "2026-12-23T15:21:18Z",
+  "totalSeeds": 213639,
   "clusters": [
     {
       "clusterPrefix": "AQU-A",
@@ -12,20 +12,20 @@
       "gzipSha256": "2a862062cb34c76d9bccc63e69f4055e7953611e913fdd50f69e68e8c0aaca18",
       "gzipBytes": 4048634,
       "badFile": "data/bad/AQU-A.json",
-      "badCount": 1036,
-      "badSha256": "8f3234392085ffb94aa8ad3278b4f0974ae47da1112c78fddd57a26e316d9df8"
+      "badCount": 1037,
+      "badSha256": "3aa4997628241862ca38728fc8dac1f630355a19f51b73b8149f730bf2d0fd38"
     },
     {
       "clusterPrefix": "AQU-C",
       "file": "data/AQU-C.json.gz",
-      "count": 5922,
-      "sha256": "c2022d326150390cedd69455d06153986c19c5c8289e695ff0b465f6f36e5887",
+      "count": 5923,
+      "sha256": "8a497814c38e841dee14719628b8358e080cd7b30f28946ff42aaff018e26077",
       "gzipFile": "data/AQU-C.json.gz",
-      "gzipSha256": "c2022d326150390cedd69455d06153986c19c5c8289e695ff0b465f6f36e5887",
-      "gzipBytes": 4051249,
+      "gzipSha256": "8a497814c38e841dee14719628b8358e080cd7b30f28946ff42aaff018e26077",
+      "gzipBytes": 4052000,
       "badFile": "data/bad/AQU-C.json",
-      "badCount": 10922,
-      "badSha256": "ab7c9d2c5ea08932b721ff6de1154a59ed29a830ea4dd121fc35cd11d67a9d36"
+      "badCount": 10928,
+      "badSha256": "245573d99bd21f4b0cfa38fd4038a0309646844011b472f57b4ad5514e66aa59"
     },
     {
       "clusterPrefix": "BAD-A",
@@ -42,14 +42,14 @@
     {
       "clusterPrefix": "CER-A",
       "file": "data/CER-A.json.gz",
-      "count": 9366,
-      "sha256": "57b2e4ee7faed04e3b7c2564e8efe59c7ef3730c41c283cf7b4ef2df5f7d9948",
+      "count": 9368,
+      "sha256": "801bd51f5cfb3bbabca0b7721d91595f54d6c433d623c7386e069710c95e178a",
       "gzipFile": "data/CER-A.json.gz",
-      "gzipSha256": "57b2e4ee7faed04e3b7c2564e8efe59c7ef3730c41c283cf7b4ef2df5f7d9948",
-      "gzipBytes": 4434234,
+      "gzipSha256": "801bd51f5cfb3bbabca0b7721d91595f54d6c433d623c7386e069710c95e178a",
+      "gzipBytes": 4435243,
       "badFile": "data/bad/CER-A.json",
-      "badCount": 1605,
-      "badSha256": "0a3adfe4db2aa18c1a1072bd146bd06e7fa22455a07c104f02e9c8217324dc43"
+      "badCount": 1606,
+      "badSha256": "f14cdb58d9d81cb2ba49fe1a0d2c1f9e7dc0bdffd2421f8ecba86d2e90e936cb"
     },
     {
       "clusterPrefix": "CER-C",
@@ -60,8 +60,8 @@
       "gzipSha256": "cc48057836c03b7a6039dee5678fc8c0e631009377f4ad9f7cc5cdaa4afdc9ae",
       "gzipBytes": 3415832,
       "badFile": "data/bad/CER-C.json",
-      "badCount": 919,
-      "badSha256": "27ed70eb8cc5d817192a000260c3f5cb069e6de9209d7023a3d586a6245f089b"
+      "badCount": 920,
+      "badSha256": "d426a138a0e27acc88ad5c7cb51c63088d3148ce164ac421019034138eacf753"
     },
     {
       "clusterPrefix": "CERS-A",
@@ -78,11 +78,11 @@
     {
       "clusterPrefix": "FRST-A",
       "file": "data/FRST-A.json.gz",
-      "count": 7517,
-      "sha256": "c62c221fe9a74f87b81d63ec2ed82fb8b659731fe52c9846061311306b388b96",
+      "count": 7518,
+      "sha256": "929d28bba4197f167fc2b5ee10aacad1c2e8b351652afff8b409f539c165671a",
       "gzipFile": "data/FRST-A.json.gz",
-      "gzipSha256": "c62c221fe9a74f87b81d63ec2ed82fb8b659731fe52c9846061311306b388b96",
-      "gzipBytes": 3670889,
+      "gzipSha256": "929d28bba4197f167fc2b5ee10aacad1c2e8b351652afff8b409f539c165671a",
+      "gzipBytes": 3671289,
       "badFile": "data/bad/FRST-A.json",
       "badCount": 17,
       "badSha256": "2b7e354008f9a032abfef89dfad5a87ccb888e867e65e17ba2a6d308ca4556c4"
@@ -96,8 +96,8 @@
       "gzipSha256": "1f1184e18ba42bf372f71404ddb575a154610b939ca32a4c025648c8d48317ee",
       "gzipBytes": 3473067,
       "badFile": "data/bad/FRST-C.json",
-      "badCount": 910,
-      "badSha256": "b0a045e99d8f1abf2de3c3aada1c89117b83c41005fd5cadc1d903b1025d1847"
+      "badCount": 911,
+      "badSha256": "8a0ec80a8a67aad9d0c00ed71a0f0bcc5193507e3dcd2bb9c13e4d83b8d87537"
     },
     {
       "clusterPrefix": "HTFST-A",
@@ -207,11 +207,11 @@
     {
       "clusterPrefix": "OCAN-A",
       "file": "data/OCAN-A.json.gz",
-      "count": 4567,
-      "sha256": "f0e6f02b9957a03213fdb270d7fc41612f8a00e513fa6427dbd6b2b5f6c833df",
+      "count": 4568,
+      "sha256": "e2f78e7a5e282d702c1d39c88d653090a2e227a67b0fb13d7741027ee2960434",
       "gzipFile": "data/OCAN-A.json.gz",
-      "gzipSha256": "f0e6f02b9957a03213fdb270d7fc41612f8a00e513fa6427dbd6b2b5f6c833df",
-      "gzipBytes": 2403572,
+      "gzipSha256": "e2f78e7a5e282d702c1d39c88d653090a2e227a67b0fb13d7741027ee2960434",
+      "gzipBytes": 2404123,
       "badFile": "data/bad/OCAN-A.json",
       "badCount": 2,
       "badSha256": "df9350993d62da7017c9c627b679a080acd0f2ae953f2f6e4c9325a0b227cfac"
@@ -219,14 +219,14 @@
     {
       "clusterPrefix": "PRE-A",
       "file": "data/PRE-A.json.gz",
-      "count": 7506,
-      "sha256": "9cf33776657cf81e9569719681f1066e7a0e3487c945c4f1e3469aaa3399345b",
+      "count": 7507,
+      "sha256": "36744869183d81814f3db7405a7b70fe163b8bb84e57bf4fd205a641db709570",
       "gzipFile": "data/PRE-A.json.gz",
-      "gzipSha256": "9cf33776657cf81e9569719681f1066e7a0e3487c945c4f1e3469aaa3399345b",
-      "gzipBytes": 3452367,
+      "gzipSha256": "36744869183d81814f3db7405a7b70fe163b8bb84e57bf4fd205a641db709570",
+      "gzipBytes": 3452749,
       "badFile": "data/bad/PRE-A.json",
-      "badCount": 4430,
-      "badSha256": "6c59e1ecb51614f26f484f8ef3a5741cfe9db91c60aa8d28289a1b7cd8286670"
+      "badCount": 4434,
+      "badSha256": "e12b505c95a81979cb31e6bb7bab895458aa7fa0943d3aadd03a21ba99ac78c1"
     },
     {
       "clusterPrefix": "PRE-C",
@@ -237,17 +237,17 @@
       "gzipSha256": "9ea30f92b9f09654c5e26a86d37c5102d111d0fba2f579f5124cc0c506082a73",
       "gzipBytes": 3100055,
       "badFile": "data/bad/PRE-C.json",
-      "badCount": 7274,
-      "badSha256": "ad7b9ca49e757351ec7fc032d65911296255ff0d01c9f820fbd4b03730d7b2f1"
+      "badCount": 7275,
+      "badSha256": "fef9d701c52352ccd54933ea8740a0a2597539ee571406159bda15f551490782"
     },
     {
       "clusterPrefix": "PRES-A",
       "file": "data/PRES-A.json.gz",
-      "count": 4631,
-      "sha256": "911b815db5a401a60b1893be21c3cf95b7007ce0cda779822b5b7bd7038c3e87",
+      "count": 4632,
+      "sha256": "aab8751e64d36f67dc836db6b77b66339c0569ce9fc8af5f7e011f25830e9e5d",
       "gzipFile": "data/PRES-A.json.gz",
-      "gzipSha256": "911b815db5a401a60b1893be21c3cf95b7007ce0cda779822b5b7bd7038c3e87",
-      "gzipBytes": 3074828,
+      "gzipSha256": "aab8751e64d36f67dc836db6b77b66339c0569ce9fc8af5f7e011f25830e9e5d",
+      "gzipBytes": 3075557,
       "badFile": "data/bad/PRES-A.json",
       "badCount": 1604,
       "badSha256": "97def86a4f8ae31970f5835febb95607c8c3ff4e10ae8664360c5735eb23b549"
@@ -312,11 +312,11 @@
     {
       "clusterPrefix": "V-BAD-C",
       "file": "data/V-BAD-C.json.gz",
-      "count": 8424,
-      "sha256": "60f2916d84519e7b41d4173c595ba4ed025c8b691f89dfa13b924504dd80ea71",
+      "count": 8425,
+      "sha256": "520c618a6772aa5fd9c097aa9b9ed3152241eed1fd07cc7f5a5aadc188710583",
       "gzipFile": "data/V-BAD-C.json.gz",
-      "gzipSha256": "60f2916d84519e7b41d4173c595ba4ed025c8b691f89dfa13b924504dd80ea71",
-      "gzipBytes": 4502943,
+      "gzipSha256": "520c618a6772aa5fd9c097aa9b9ed3152241eed1fd07cc7f5a5aadc188710583",
+      "gzipBytes": 4503474,
       "badFile": "data/bad/V-BAD-C.json",
       "badCount": 210,
       "badSha256": "06ec5e30de77be44460e402378a348a9e0b5631e5ee7536c81252e2687f1bb89"
@@ -336,14 +336,14 @@
     {
       "clusterPrefix": "V-CERS-C",
       "file": "data/V-CERS-C.json.gz",
-      "count": 4960,
-      "sha256": "08ff6422ffe6a76201ac29b539ab5ae845b89406ef5cb2d16f5aa64d2663d7bc",
+      "count": 4962,
+      "sha256": "8f0bbadedf3591476e4096df7a80f8527d4602d918f8030a9dc6917d3bb680b8",
       "gzipFile": "data/V-CERS-C.json.gz",
-      "gzipSha256": "08ff6422ffe6a76201ac29b539ab5ae845b89406ef5cb2d16f5aa64d2663d7bc",
-      "gzipBytes": 2754969,
+      "gzipSha256": "8f0bbadedf3591476e4096df7a80f8527d4602d918f8030a9dc6917d3bb680b8",
+      "gzipBytes": 2755978,
       "badFile": "data/bad/V-CERS-C.json",
-      "badCount": 2615,
-      "badSha256": "718c377c173009c9fc6a05342c6ba2ec4c2ac7a98e12f23d977dc2a82367c522"
+      "badCount": 2617,
+      "badSha256": "f59a8cd181edcebd05d62b402cde220bcdd856f6af18e169dcace0f76a6bf828"
     },
     {
       "clusterPrefix": "V-FRST-C",
@@ -384,8 +384,8 @@
       "gzipSha256": "4a72552c31bed221257f1cfc60b34a744932e5a267b1399b4a09ceff73e11dc7",
       "gzipBytes": 3330635,
       "badFile": "data/bad/V-OASIS-C.json",
-      "badCount": 5652,
-      "badSha256": "3c2cbf1955f641a20ba0baed41461607cc7467db3acd7d5d38598dbbe2e766f2"
+      "badCount": 5653,
+      "badSha256": "2f846f85e8203e015afb533c95d5cc83b761780d98b86620ca354efc654ebf98"
     },
     {
       "clusterPrefix": "V-OCAN-C",
@@ -408,8 +408,8 @@
       "gzipSha256": "0911e5de9ed792dbf1f7670fbf54d2675fbae112ca5442ba3909d7369c1c1ed2",
       "gzipBytes": 3632288,
       "badFile": "data/bad/V-PRE-C.json",
-      "badCount": 2892,
-      "badSha256": "04475957ec8a950fe8259f2c839c842cd79f6fbf04227928abe4f223c07e10fd"
+      "badCount": 2897,
+      "badSha256": "f40a6d1b0ff8bd1df45a67eaf33fe4de58a693d0fad076d467fe0ff060e7dd61"
     },
     {
       "clusterPrefix": "V-PRES-C",
@@ -420,8 +420,8 @@
       "gzipSha256": "7273c20a9c018a8cfcf451289ec1d4433879263b9cf73a06c6ebc76d405771ec",
       "gzipBytes": 3404370,
       "badFile": "data/bad/V-PRES-C.json",
-      "badCount": 2077,
-      "badSha256": "848d31809aa8ffb110d740200f0b962258c44fac663fc4186bc59c35ca62e89b"
+      "badCount": 2080,
+      "badSha256": "5265531ef81dc6a8687b7f3a09c3f5b4b65d33579dd97adbe6cc799ec10b0e1f"
     },
     {
       "clusterPrefix": "V-SFRZ-C",
@@ -447,14 +447,14 @@
     {
       "clusterPrefix": "V-SWMP-C",
       "file": "data/V-SWMP-C.json.gz",
-      "count": 6082,
-      "sha256": "65172b5e06d63bc640d5f4790146c68211df7fb957aab266b6ed6b04237ed6bd",
+      "count": 6083,
+      "sha256": "a779848ec500f3eccae437052984e75cb517157b0489250019f293b90a93e4fe",
       "gzipFile": "data/V-SWMP-C.json.gz",
-      "gzipSha256": "65172b5e06d63bc640d5f4790146c68211df7fb957aab266b6ed6b04237ed6bd",
-      "gzipBytes": 5155782,
+      "gzipSha256": "a779848ec500f3eccae437052984e75cb517157b0489250019f293b90a93e4fe",
+      "gzipBytes": 5156807,
       "badFile": "data/bad/V-SWMP-C.json",
-      "badCount": 4442,
-      "badSha256": "2aed3cc9033a4104c7e19b1bb403e64708d665e7fc75af2eafe54dc2fb600dbe"
+      "badCount": 4444,
+      "badSha256": "92402edfe57c538f2f64b410f58e17510bf5ac65d12a58e9059df090a2e3a5a6"
     },
     {
       "clusterPrefix": "V-VOLCA-C",
